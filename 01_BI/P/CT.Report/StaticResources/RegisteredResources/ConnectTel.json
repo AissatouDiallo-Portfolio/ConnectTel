@@ -1,0 +1,17 @@
+{
+  "name": "ConnectTel",
+  "dataColors": [
+    "#963F92",
+    "#DE6F44",
+    "#32113E",
+    "#8A5E96",
+    "#67A47C",
+    "#ADB8CB"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#32113E",
+  "tableAccent": "#963F92",
+  "good": "#0B6C52",
+  "bad": "#B34330",
+  "neutral": "#B47423"
+}

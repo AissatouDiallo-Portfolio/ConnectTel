@@ -1,0 +1,111 @@
+﻿Controle;Expression;Valeur
+Lignes nettoyées;[Volume étudié];10368
+Taille du calendrier;COUNTROWS('Calendrier');1461
+Lignes de scores;COUNTROWS('Revue');7776
+Résiliations 2022;CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2022);0.07484567901234568
+Contrôle annuel 2022;CALCULATE([Cumul annuel], 'Calendrier'[Exercice] = 2022);0.07484567901234568
+Résiliations 2023;CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2023);0.08410493827160494
+Contrôle annuel 2023;CALCULATE([Cumul annuel], 'Calendrier'[Exercice] = 2023);0.08410493827160494
+Résiliations 2024;CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2024);0.08256172839506173
+Contrôle annuel 2024;CALCULATE([Cumul annuel], 'Calendrier'[Exercice] = 2024);0.08256172839506173
+Résiliations 2025;CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025);0.0775462962962963
+Contrôle annuel 2025;CALCULATE([Cumul annuel], 'Calendrier'[Exercice] = 2025);0.0775462962962963
+Premier exercice, N-1 vide;CALCULATE(IF(ISBLANK([Référence N-1]),1,0), 'Calendrier'[Exercice] = 2022);1
+Année précédente;CALCULATE([Référence N-1], 'Calendrier'[Exercice] = 2025);0.08256172839506173
+Variation en points;CALCULATE([Évolution en points], 'Calendrier'[Exercice] = 2025);-0.501543209876544
+Douze mois glissants;CALCULATE([Sur douze mois], 'Calendrier'[Exercice] = 2025);0.0775462962962963
+Boutique / volume;"CALCULATE([Volume étudié], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Boutique"")";648
+Boutique / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Boutique"")";0.08179012345679013
+Boutique / cas observés;"CALCULATE([Cas observés], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Boutique"")";53
+En ligne / volume;"CALCULATE([Volume étudié], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"")";648
+En ligne / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"")";0.06481481481481481
+En ligne / cas observés;"CALCULATE([Cas observés], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"")";42
+Partenaires / volume;"CALCULATE([Volume étudié], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"")";648
+Partenaires / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"")";0.1111111111111111
+Partenaires / cas observés;"CALCULATE([Cas observés], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"")";72
+Télévente / volume;"CALCULATE([Volume étudié], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Télévente"")";648
+Télévente / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Télévente"")";0.05246913580246913
+Télévente / cas observés;"CALCULATE([Cas observés], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Télévente"")";34
+Fibre / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"")";0.12037037037037036
+Mobile / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Mobile"")";0.1111111111111111
+Duo / Résiliations;"CALCULATE([Résiliations], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Duo"")";0.10185185185185185
+2022 Tous Tous 15 / 3;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3);-3828.3749999999995
+Complément 2022 Tous Tous 15 / 3;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3);7776
+2022 Tous Tous 0 / 15;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15);-38880.0
+Complément 2022 Tous Tous 0 / 15;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15);38880
+2022 Tous Tous 60 / 0;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0);15790.500000000002
+Complément 2022 Tous Tous 60 / 0;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0);0
+2022 Partenaires Fibre 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-120.32999999999993
+Complément 2022 Partenaires Fibre 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";648
+2022 Partenaires Fibre 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-3240.0
+Complément 2022 Partenaires Fibre 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";3240
+2022 Partenaires Fibre 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";2110.6800000000003
+Complément 2022 Partenaires Fibre 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2022 En ligne Tous 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-1255.455
+Complément 2022 En ligne Tous 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";1944
+2022 En ligne Tous 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-9720.0
+Complément 2022 En ligne Tous 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";9720
+2022 En ligne Tous 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";2754.1800000000003
+Complément 2022 En ligne Tous 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2022 Tous Duo 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-667.4399999999996
+Complément 2022 Tous Duo 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";2592
+2022 Tous Duo 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-12960.0
+Complément 2022 Tous Duo 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";12960
+2022 Tous Duo 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2022, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";7698.240000000002
+Complément 2022 Tous Duo 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2022, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2024 Tous Tous 15 / 3;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3);-3453.66
+Complément 2024 Tous Tous 15 / 3;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3);7776
+2024 Tous Tous 0 / 15;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15);-38880.0
+Complément 2024 Tous Tous 0 / 15;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15);38880
+2024 Tous Tous 60 / 0;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0);17289.36
+Complément 2024 Tous Tous 60 / 0;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0);0
+2024 Partenaires Fibre 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";76.18499999999995
+Complément 2024 Partenaires Fibre 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";648
+2024 Partenaires Fibre 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-3240.0
+Complément 2024 Partenaires Fibre 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";3240
+2024 Partenaires Fibre 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";2896.74
+Complément 2024 Partenaires Fibre 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2024 En ligne Tous 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-1128.7349999999997
+Complément 2024 En ligne Tous 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";1944
+2024 En ligne Tous 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-9720.0
+Complément 2024 En ligne Tous 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";9720
+2024 En ligne Tous 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";3261.060000000001
+Complément 2024 En ligne Tous 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2024 Tous Duo 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-420.92999999999984
+Complément 2024 Tous Duo 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";2592
+2024 Tous Duo 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-12960.0
+Complément 2024 Tous Duo 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";12960
+2024 Tous Duo 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2024, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";8684.28
+Complément 2024 Tous Duo 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2024, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2025 Tous Tous 15 / 3;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3);-3636.3149999999996
+Complément 2025 Tous Tous 15 / 3;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3);7776
+2025 Tous Tous 0 / 15;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15);-38880.0
+Complément 2025 Tous Tous 0 / 15;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15);38880
+2025 Tous Tous 60 / 0;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0);16558.74
+Complément 2025 Tous Tous 60 / 0;CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0);0
+2025 Partenaires Fibre 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-123.79499999999996
+Complément 2025 Partenaires Fibre 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";648
+2025 Partenaires Fibre 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-3240.0
+Complément 2025 Partenaires Fibre 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";3240
+2025 Partenaires Fibre 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";2096.82
+Complément 2025 Partenaires Fibre 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""Partenaires"", 'Categorie'[Famille] = ""Fibre"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2025 En ligne Tous 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-1094.58
+Complément 2025 En ligne Tous 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";1944
+2025 En ligne Tous 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-9720.0
+Complément 2025 En ligne Tous 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";9720
+2025 En ligne Tous 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";3397.68
+Complément 2025 En ligne Tous 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Entite'[Groupe] = ""En ligne"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+2025 Tous Duo 15 / 3;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";-414.9899999999998
+Complément 2025 Tous Duo 15 / 3;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 15, 'Hypothese'[Valeur] = 3)";2592
+2025 Tous Duo 0 / 15;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";-12960.0
+Complément 2025 Tous Duo 0 / 15;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 0, 'Hypothese'[Valeur] = 15)";12960
+2025 Tous Duo 60 / 0;"CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";8708.04
+Complément 2025 Tous Duo 60 / 0;"CALCULATE([Frais de campagne], 'Calendrier'[Exercice] = 2025, 'Categorie'[Famille] = ""Duo"", 'Levier'[Valeur] = 60, 'Hypothese'[Valeur] = 0)";0
+Valeurs par défaut;CALCULATE([Contribution nette], 'Calendrier'[Exercice] = 2025);-3636.3149999999996
+Détections retenues;[Détections retenues];88.0
+Précision du modèle;[Précision du modèle];0.33846154
+Rappel du modèle;[Rappel du modèle];0.43781095
+Résultat du modèle Logistique;"CALCULATE([Détectés], 'Revue'[Methode] = ""Logistique"")";88.0
+Résultat du modèle Gradient;"CALCULATE([Détectés], 'Revue'[Methode] = ""Gradient"")";98.0
+Résultat du modèle Neurones;"CALCULATE([Détectés], 'Revue'[Methode] = ""Neurones"")";84.0
+Classement mensuel;[Revue mensuelle retenue];88

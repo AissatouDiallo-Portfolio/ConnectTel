@@ -1,0 +1,79 @@
+{
+  "i": 1,
+  "name": "ConnectTel",
+  "sector": "Télécoms",
+  "domain": "Fidélisation des abonnés",
+  "question": "Quels clients rappeler avant leur départ ?",
+  "group": "Canal",
+  "groups": [
+    "Boutique",
+    "En ligne",
+    "Partenaires",
+    "Télévente"
+  ],
+  "family": "Offre",
+  "families": [
+    "Fibre",
+    "Mobile",
+    "Duo"
+  ],
+  "kpi": [
+    [
+      "Résiliations",
+      "Cible",
+      "Nombre",
+      "%"
+    ],
+    [
+      "Contrats",
+      "Nombre",
+      "",
+      "n"
+    ],
+    [
+      "Mensualités perdues",
+      "Perdu",
+      "",
+      "€"
+    ],
+    [
+      "Forfait moyen",
+      "Revenu",
+      "Nombre",
+      "€"
+    ]
+  ],
+  "headers": [
+    "Départs et abonnements",
+    "Campagne de rappel",
+    "Probabilité de départ",
+    "Contrats suivis"
+  ],
+  "colors": [
+    "#32113E",
+    "#963F92",
+    "#FF9BBB",
+    "#FFF1F5"
+  ],
+  "cible": "Résiliation le mois suivant",
+  "finding": "Le canal Partenaires perd 11,1 % de ses abonnés suivis. Les mensualités perdues sur ce canal totalisent 2 955 €.",
+  "title": "contribution nette",
+  "inputs": [
+    "Mensualités préservées (%)",
+    "Coût par appel (€)"
+  ],
+  "ranges": [
+    [
+      0,
+      60,
+      1,
+      15
+    ],
+    [
+      0,
+      15,
+      1,
+      3
+    ]
+  ]
+}

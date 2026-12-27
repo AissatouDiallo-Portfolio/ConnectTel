@@ -1,0 +1,14 @@
+﻿Champ,Description
+ID,Identifiant unique après dédoublonnage
+Mois,Mois de référence au format AAAA-MM
+Groupe,"Canal · Boutique, En ligne, Partenaires, Télévente"
+Famille,"Offre · Fibre, Mobile, Duo"
+Alertes,Sessions interrompues parmi les 200 dernières connexions
+Cible,"Résiliation le mois suivant, 1 si oui, 0 sinon"
+Nombre,Effectif de la cellule mensuelle
+Anciennete,Mois de présence
+Tickets,Tickets ouverts le mois précédent
+FinPromo,"Fin de remise connue, 0 ou 1"
+Revenu,Prix du forfait mensuel en €
+Perdu,Mensualité perdue à la résiliation en €
+Coupures,Durée des interruptions en minutes

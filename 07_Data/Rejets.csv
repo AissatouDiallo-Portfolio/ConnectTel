@@ -1,0 +1,33 @@
+ID,Mois,Groupe,Famille,Alertes,Anciennete,Tickets,FinPromo,Cible,Revenu,Perdu,Coupures,Motif
+12,2022-01,Boutique,Fibre,16,12,2,1,0,37,0,29,Doublon
+13,2022-01,Boutique,Fibre,1,61,4,0,0,40,0,2,Doublon
+14,2022-01,Boutique,Fibre,36,48,4,0,0,47,0,56,Doublon
+15,2022-01,Boutique,Fibre,14,31,3,0,0,47,0,21,Doublon
+16,2022-01,Boutique,Fibre,5,58,3,0,0,41,0,7,Doublon
+17,2022-01,Boutique,Fibre,51,44,0,0,0,43,0,51,Doublon
+18,2022-01,Boutique,Fibre,61,7,4,1,0,39,0,113,Doublon
+19,2022-01,Boutique,Mobile,11,1,2,0,1,26,26,22,Doublon
+20,2022-01,Boutique,Mobile,19,26,4,0,0,26,0,37,Doublon
+21,2022-01,Boutique,Mobile,73,33,0,0,0,25,0,123,Doublon
+22,2022-01,Boutique,Mobile,4,15,1,0,0,25,0,4,Doublon
+23,2022-01,Boutique,Mobile,3,8,0,1,0,22,0,6,Doublon
+24,2022-01,Boutique,Mobile,37,9,1,1,0,21,0,55,Doublon
+25,2022-01,Boutique,Mobile,13,30,1,0,0,28,0,19,Doublon
+26,2022-01,Boutique,Mobile,3,27,4,1,0,23,0,5,Doublon
+27,2022-01,Boutique,Mobile,35,54,4,0,1,22,22,65,Doublon
+28,2022-01,Boutique,Mobile,41,22,3,0,0,25,0,47,Doublon
+29,2022-01,Boutique,Mobile,57,53,0,0,0,22,0,92,Doublon
+30,2022-01,Boutique,Mobile,12,60,2,0,0,20,0,17,Doublon
+31,2022-01,Boutique,Mobile,39,32,1,0,0,20,0,78,Doublon
+32,2022-01,Boutique,Mobile,24,45,4,0,0,25,0,41,Doublon
+33,2022-01,Boutique,Mobile,2,50,1,0,0,24,0,4,Doublon
+34,2022-01,Boutique,Mobile,16,7,0,0,0,24,0,25,Doublon
+-1,2022-01,Boutique,Fibre,-5,48,3,0,1,40,40,76,Hors domaine
+-2,2022-01,Boutique,Fibre,-5,61,3,1,0,38,0,5,Hors domaine
+-3,2022-01,Boutique,Fibre,-5,27,3,0,0,39,0,58,Hors domaine
+-4,2022-01,Boutique,Fibre,-5,37,1,0,0,39,0,15,Hors domaine
+-5,2022-01,Boutique,Fibre,-5,53,0,0,0,45,0,4,Hors domaine
+-6,2022-01,Boutique,Fibre,-5,4,4,0,0,41,0,75,Hors domaine
+-7,2022-01,Boutique,Fibre,-5,24,1,0,0,45,0,9,Hors domaine
+-8,2022-01,Boutique,Fibre,-5,48,1,0,0,47,0,1,Hors domaine
+-9,2022-01,Boutique,Fibre,-5,19,0,0,0,44,0,36,Hors domaine

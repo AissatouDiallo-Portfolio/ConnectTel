@@ -1,0 +1,5 @@
+﻿Rôle;Droit modèle;Table;Condition
+Lecture_Boutique;read;Entite;"'Entite'[Groupe] = ""Boutique"""
+Lecture_En_ligne;read;Entite;"'Entite'[Groupe] = ""En ligne"""
+Lecture_Partenaires;read;Entite;"'Entite'[Groupe] = ""Partenaires"""
+Lecture_Televente;read;Entite;"'Entite'[Groupe] = ""Télévente"""

@@ -1,0 +1,32 @@
+﻿Table;Champ;Type;Visibilité;Définition
+Calendrier;Date;dateTime;Visible;Clé quotidienne
+Calendrier;Exercice;int64;Visible;Année civile
+Calendrier;Trimestre;string;Visible;Trimestre civil
+Calendrier;MoisNo;int64;Masqué;Ordre calendaire du mois
+Calendrier;Mois;string;Visible;Nom du mois
+Calendrier;Periode;string;Visible;Mois au format AAAA-MM
+Calendrier;Semestre;string;Visible;S1 ou S2
+Entite;Groupe;string;Visible;Canal
+Categorie;Famille;string;Visible;Offre
+Levier;Valeur;int64;Visible;Pertes évitées (%)
+Hypothese;Valeur;int64;Visible;Coût par appel (€)
+Operations;DateMois;dateTime;Masqué;Mois civil, date de rattachement
+Operations;ID;int64;Visible;Identifiant unique après dédoublonnage
+Operations;Groupe;string;Masqué;Canal · Boutique, En ligne, Partenaires, Télévente
+Operations;Famille;string;Masqué;Offre · Fibre, Mobile, Duo
+Operations;Alertes;int64;Masqué;Sessions interrompues parmi les 200 dernières connexions
+Operations;Anciennete;int64;Masqué;Mois de présence
+Operations;Tickets;int64;Masqué;Tickets ouverts le mois précédent
+Operations;FinPromo;int64;Masqué;Fin de remise connue, 0 ou 1
+Operations;Cible;int64;Masqué;Résiliation le mois suivant, 1 si oui, 0 sinon
+Operations;Revenu;int64;Masqué;Prix du forfait mensuel en €
+Operations;Perdu;int64;Masqué;Mensualité perdue à la résiliation en €
+Operations;Coupures;int64;Masqué;Durée des interruptions en minutes
+Revue;ID;int64;Masqué;Clé de la ligne de test
+Revue;DateMois;dateTime;Masqué;Mois du test
+Revue;Groupe;string;Masqué;Canal
+Revue;Famille;string;Masqué;Offre
+Revue;Incident;int64;Masqué;Résultat constaté pour la cible
+Revue;Methode;string;Visible;Algorithme comparé
+Revue;Note;double;Masqué;Probabilité estimée avant observation
+Revue;Objet;string;Masqué;Cible principale ou paiement

@@ -1,0 +1,8 @@
+Aissatou Diallo / ConnectTel / Archive des contrôles V2
+
+Microsoft.AnalysisServices.Tabular.Database DeserializeDatabase(System.String, Microsoft.AnalysisServices.Tabular.DeserializeOptions, Microsoft.AnalysisServices.CompatibilityMode)
+ConnectTel 7 6 4
+measures 47
+refs [('Operations', 'Calendrier'), ('Operations', 'Entite'), ('Operations', 'Categorie'), ('Revue', 'Calendrier'), ('Revue', 'Entite'), ('Revue', 'Categorie')]
+[('Lecture_Boutique', 1), ('Lecture_En_ligne', 1), ('Lecture_Partenaires', 1), ('Lecture_Televente', 1)]
+TMDL ok 7 47
